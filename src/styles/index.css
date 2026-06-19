@@ -1,0 +1,219 @@
+@import 'tailwindcss';
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+/* PawFinder design tokens */
+@theme {
+  --color-paw-orange: #f97316;
+  --color-paw-orange-dark: #ea580c;
+  --color-paw-cream: #fff7ed;
+  --color-paw-cream-dark: #ffedd5;
+  --color-paw-brown: #78350f;
+  --color-paw-brown-light: #92400e;
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+}
+
+/* Base */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-paw-cream);
+  color: #1c1917;
+  overflow-x: hidden;
+}
+
+body.dark-mode {
+  background-color: #1c1917;
+  color: #fafaf9;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 8px 32px rgba(120, 53, 15, 0.08);
+}
+
+.dark-mode .glass {
+  background: rgba(41, 37, 36, 0.75);
+  border-color: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(249, 115, 22, 0.12);
+  border-radius: 1.25rem;
+  box-shadow: 0 4px 24px rgba(120, 53, 15, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dark-mode .glass-card {
+  background: rgba(41, 37, 36, 0.85);
+  border-color: rgba(249, 115, 22, 0.2);
+}
+
+.glass-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(249, 115, 22, 0.15);
+}
+
+/* Gradient backgrounds */
+.gradient-hero {
+  background: linear-gradient(
+    135deg,
+    #fff7ed 0%,
+    #ffedd5 40%,
+    #fed7aa 70%,
+    #fdba74 100%
+  );
+}
+
+.dark-mode .gradient-hero {
+  background: linear-gradient(135deg, #1c1917 0%, #292524 40%, #44403c 100%);
+}
+
+.gradient-orange {
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 50%, #c2410c 100%);
+}
+
+/* Buttons */
+.btn-paw {
+  background: linear-gradient(135deg, #f97316, #ea580c);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.75rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 14px rgba(249, 115, 22, 0.35);
+}
+
+.btn-paw:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(249, 115, 22, 0.45);
+  color: white;
+}
+
+.btn-paw-outline {
+  background: transparent;
+  color: #ea580c;
+  border: 2px solid #f97316;
+  padding: 0.7rem 1.65rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-paw-outline:hover {
+  background: #f97316;
+  color: white;
+}
+
+.dark-mode .btn-paw-outline {
+  color: #fdba74;
+  border-color: #fdba74;
+}
+
+/* Skeleton loader */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #ffedd5 25%, #fed7aa 50%, #ffedd5 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.dark-mode .skeleton {
+  background: linear-gradient(90deg, #292524 25%, #44403c 50%, #292524 75%);
+  background-size: 200% 100%;
+}
+
+/* Scroll progress */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #f97316, #ea580c);
+  z-index: 9999;
+  transition: width 0.1s ease;
+}
+
+/* Section spacing */
+.section-padding {
+  padding: 5rem 0;
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 3rem 0;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fff7ed;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #f97316;
+  border-radius: 4px;
+}
+
+.dark-mode ::-webkit-scrollbar-track {
+  background: #292524;
+}
+
+/* Bootstrap overrides for dark mode */
+.dark-mode .form-control,
+.dark-mode .form-select {
+  background-color: #292524;
+  border-color: #44403c;
+  color: #fafaf9;
+}
+
+.dark-mode .form-control:focus,
+.dark-mode .form-select:focus {
+  background-color: #292524;
+  color: #fafaf9;
+  border-color: #f97316;
+  box-shadow: 0 0 0 0.2rem rgba(249, 115, 22, 0.25);
+}
+
+.dark-mode .text-muted {
+  color: #a8a29e !important;
+}
+
+/* Page transition wrapper */
+.page-wrapper {
+  min-height: calc(100vh - 80px);
+}

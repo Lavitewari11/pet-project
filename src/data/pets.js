@@ -1,0 +1,228 @@
+/**
+ * Sample pet data for PawFinder listing and detail pages
+ */
+
+export const pets = [
+  {
+    id: '1',
+    name: 'Buddy',
+    breed: 'Golden Retriever',
+    age: '2 years',
+    ageGroup: 'adult',
+    gender: 'Male',
+    location: 'San Francisco, CA',
+    type: 'dog',
+    category: ['dog', 'adult'],
+    image: 'https://images.unsplash.com/photo-1633722715463-d30f4f325e24?w=600&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1633722715463-d30f4f325e24?w=800&q=80',
+      'https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=800&q=80',
+      'https://images.unsplash.com/photo-1552053831-71594a27632d?w=800&q=80',
+    ],
+    personality: ['Friendly', 'Playful', 'Loyal', 'Great with kids'],
+    vaccinated: true,
+    adoptionFee: 150,
+    description:
+      'Buddy is a gentle soul who loves long walks and belly rubs. He was rescued from an overcrowded shelter and is ready for his forever home.',
+    featured: true,
+  },
+  {
+    id: '2',
+    name: 'Luna',
+    breed: 'Siamese Cat',
+    age: '1 year',
+    ageGroup: 'adult',
+    gender: 'Female',
+    location: 'Portland, OR',
+    type: 'cat',
+    category: ['cat', 'adult'],
+    image: 'https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=800&q=80',
+      'https://images.unsplash.com/photo-1574158622682-e40e69881006?w=800&q=80',
+    ],
+    personality: ['Curious', 'Affectionate', 'Vocal', 'Indoor lover'],
+    vaccinated: true,
+    adoptionFee: 100,
+    description:
+      'Luna is an elegant Siamese with striking blue eyes. She enjoys sunny windowsills and gentle chin scratches.',
+    featured: true,
+  },
+  {
+    id: '3',
+    name: 'Max',
+    breed: 'Labrador Mix',
+    age: '4 months',
+    ageGroup: 'puppy',
+    gender: 'Male',
+    location: 'Austin, TX',
+    type: 'dog',
+    category: ['dog', 'puppy'],
+    image: 'https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=600&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=800&q=80',
+      'https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=800&q=80',
+    ],
+    personality: ['Energetic', 'Cheeky', 'Trainable', 'Social'],
+    vaccinated: true,
+    adoptionFee: 200,
+    description:
+      'Max is a bouncy puppy full of joy. He is learning basic commands and would thrive in an active family.',
+    featured: true,
+  },
+  {
+    id: '4',
+    name: 'Whiskers',
+    breed: 'Persian Cat',
+    age: '3 years',
+    ageGroup: 'adult',
+    gender: 'Male',
+    location: 'Seattle, WA',
+    type: 'cat',
+    category: ['cat', 'adult'],
+    image: 'https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=600&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=800&q=80',
+    ],
+    personality: ['Calm', 'Regal', 'Quiet', 'Lap cat'],
+    vaccinated: true,
+    adoptionFee: 120,
+    description:
+      'Whiskers is a fluffy Persian who prefers a peaceful home. He loves grooming sessions and cozy naps.',
+    featured: false,
+  },
+  {
+    id: '5',
+    name: 'Charlie',
+    breed: 'Cockatiel',
+    age: '2 years',
+    ageGroup: 'adult',
+    gender: 'Male',
+    location: 'Denver, CO',
+    type: 'bird',
+    category: ['bird', 'adult'],
+    image: 'https://images.unsplash.com/photo-1552728088-57bdde30beb3?w=600&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1552728088-57bdde30beb3?w=800&q=80',
+    ],
+    personality: ['Musical', 'Social', 'Intelligent', 'Gentle'],
+    vaccinated: false,
+    adoptionFee: 75,
+    description:
+      'Charlie whistles cheerful tunes and loves interacting with his humans. Perfect for bird enthusiasts.',
+    featured: false,
+  },
+  {
+    id: '6',
+    name: 'Bella',
+    breed: 'Beagle',
+    age: '5 months',
+    ageGroup: 'puppy',
+    gender: 'Female',
+    location: 'Chicago, IL',
+    type: 'dog',
+    category: ['dog', 'puppy'],
+    image: 'https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?w=600&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?w=800&q=80',
+    ],
+    personality: ['Sniff explorer', 'Sweet', 'Food motivated', 'Curious'],
+    vaccinated: true,
+    adoptionFee: 180,
+    description:
+      'Bella has the classic Beagle nose for adventure. She is crate-trained and ready to join your pack.',
+    featured: true,
+  },
+  {
+    id: '7',
+    name: 'Milo',
+    breed: 'Tabby Cat',
+    age: '6 months',
+    ageGroup: 'puppy',
+    gender: 'Male',
+    location: 'Boston, MA',
+    type: 'cat',
+    category: ['cat', 'puppy'],
+    image: 'https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?w=600&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?w=800&q=80',
+    ],
+    personality: ['Playful', 'Mischievous', 'Cuddly', 'Fast learner'],
+    vaccinated: true,
+    adoptionFee: 90,
+    description:
+      'Milo is a young tabby who turns cardboard boxes into playgrounds. He gets along with other cats.',
+    featured: false,
+  },
+  {
+    id: '8',
+    name: 'Rocky',
+    breed: 'German Shepherd',
+    age: '3 years',
+    ageGroup: 'adult',
+    gender: 'Male',
+    location: 'Phoenix, AZ',
+    type: 'dog',
+    category: ['dog', 'adult'],
+    image: 'https://images.unsplash.com/photo-1560772355-74c2eabc2f2b?w=600&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1560772355-74c2eabc2f2b?w=800&q=80',
+    ],
+    personality: ['Protective', 'Smart', 'Loyal', 'Active'],
+    vaccinated: true,
+    adoptionFee: 175,
+    description:
+      'Rocky is a trained shepherd looking for an experienced owner who enjoys outdoor activities.',
+    featured: false,
+  },
+  {
+    id: '9',
+    name: 'Kiwi',
+    breed: 'Parakeet',
+    age: '1 year',
+    ageGroup: 'adult',
+    gender: 'Female',
+    location: 'Miami, FL',
+    type: 'bird',
+    category: ['bird', 'adult'],
+    image: 'https://images.unsplash.com/photo-1522926193341-e9ffd086ecfe?w=600&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1522926193341-e9ffd086ecfe?w=800&q=80',
+    ],
+    personality: ['Colorful', 'Active', 'Chirpy', 'Easy care'],
+    vaccinated: false,
+    adoptionFee: 50,
+    description:
+      'Kiwi is a vibrant parakeet perfect for first-time bird owners. She comes with a starter cage.',
+    featured: false,
+  },
+  {
+    id: '10',
+    name: 'Daisy',
+    breed: 'Cocker Spaniel',
+    age: '7 months',
+    ageGroup: 'puppy',
+    gender: 'Female',
+    location: 'Nashville, TN',
+    type: 'dog',
+    category: ['dog', 'puppy'],
+    image: 'https://images.unsplash.com/photo-1588943211346-0908a1fb0b04?w=600&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1588943211346-0908a1fb0b04?w=800&q=80',
+    ],
+    personality: ['Gentle', 'Fluffy', 'Patient', 'Kid-friendly'],
+    vaccinated: true,
+    adoptionFee: 195,
+    description:
+      'Daisy has soulful eyes and a heart of gold. She is house-trained and loves fetch in the yard.',
+    featured: true,
+  },
+];
+
+export function getPetById(id) {
+  return pets.find((pet) => pet.id === id);
+}
+
+export function getFeaturedPets() {
+  return pets.filter((pet) => pet.featured);
+}
